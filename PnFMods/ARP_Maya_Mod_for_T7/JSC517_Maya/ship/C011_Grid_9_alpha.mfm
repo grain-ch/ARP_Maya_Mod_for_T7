@@ -1,0 +1,7 @@
+<C011_Grid_9_alpha.mfm>
+	<fx>	shaders/std_effects/grid_alpha.fx	</fx>
+	<collisionFlags>	0	</collisionFlags>
+	<property>	diffuseMap
+		<Texture>	PnFMods/ARP_Maya_Mod_for_T7/JSC517_Maya/ship/C011_Grid_9_alpha_a.dds	</Texture>
+	</property>
+</C011_Grid_9_alpha.mfm>

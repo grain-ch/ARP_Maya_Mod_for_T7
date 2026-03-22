@@ -1,0 +1,10 @@
+<JSC049_Maya_1944_Hull_wire.mfm>
+	<fx>	shaders/materials/pbs/wire_material.fx	</fx>
+	<collisionFlags>	0	</collisionFlags>
+	<property>	diffuseMap
+		<Texture>	PnFMods/ARP_Maya_Mod_for_T7/JSC517_Maya/ship/JSC049_Maya_1944_Hull_a.dds	</Texture>
+	</property>
+	<property>	metallicGlossMap
+		<Texture>	PnFMods/ARP_Maya_Mod_for_T7/JSC517_Maya/ship/JSC049_Maya_1944_Hull_mg.dds	</Texture>
+	</property>
+</JSC049_Maya_1944_Hull_wire.mfm>

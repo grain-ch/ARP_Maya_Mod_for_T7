@@ -1,0 +1,10 @@
+<JAF017_Mitsubishi_A6M2_N_wire.mfm>
+	<fx>	shaders/materials/pbs/wire_material.fx	</fx>
+	<collisionFlags>	0	</collisionFlags>
+	<property>	diffuseMap
+		<Texture>	PnFMods/ARP_Maya_Mod_for_T7/JSC517_Maya/aircraft/JAF017_Mitsubishi_A6M2_N_a.dds	</Texture>
+	</property>
+	<property>	metallicGlossMap
+		<Texture>	PnFMods/ARP_Maya_Mod_for_T7/JSC517_Maya/aircraft/JAF017_Mitsubishi_A6M2_N_mg.dds	</Texture>
+	</property>
+</JAF017_Mitsubishi_A6M2_N_wire.mfm>
